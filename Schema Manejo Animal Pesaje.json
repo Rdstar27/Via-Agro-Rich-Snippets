@@ -1,0 +1,48 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/manejo-animal/pesaje/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manejo Animal",
+          "item": "https://via-agro.com/manejo-animal"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pesaje",
+          "item": "https://via-agro.com/manejo-animal/pesaje"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://via-agro.com/manejo-animal/pesaje/#page",
+      "url": "https://via-agro.com/manejo-animal/pesaje",
+      "name": "Pesaje para ganado en Costa Rica — Via Agro",
+      "description": "Equipos y soluciones de pesaje para el manejo y control eficiente de ganado en fincas de Costa Rica. Via Agro, distribuidores especializados en manejo animal.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/manejo-animal/pesaje/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      }
+    }
+  ]
+}
+</script>

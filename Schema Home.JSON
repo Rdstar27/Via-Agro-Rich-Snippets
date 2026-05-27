@@ -1,0 +1,132 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://via-agro.com/#website",
+      "url": "https://via-agro.com",
+      "name": "Vía Agro",
+      "description": "Distribuidor especializado de medicamentos veterinarios y soluciones agropecuarias en Costa Rica con más de 21 años de experiencia.",
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "inLanguage": "es"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://via-agro.com/#organization",
+      "name": "Vía Agro",
+      "alternateName": "Via Agro S.A.",
+      "slogan": "Salud y Bienestar Animal",
+      "description": "Distribuidor especializado de medicamentos veterinarios y soluciones agropecuarias en Costa Rica con más de 21 años de experiencia.",
+      "url": "https://via-agro.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://via-agro.com/logo.png",
+        "width": 200,
+        "height": 60
+      },
+      "sameAs": [
+        "https://www.facebook.com/ViaAgroPets/?locale=es_LA",
+        "https://www.facebook.com/ViaAgroManejoAnimal?locale=es_LA",
+        "https://www.instagram.com/viaagro_pets/",
+        "https://www.instagram.com/viaagro_manejo.animal/",
+        "https://www.linkedin.com/company/via-agro"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Dr. Javier Molina",
+        "jobTitle": "Fundador"
+      },
+      "foundingDate": "2003",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Costa Rica"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+506-6317-0116",
+          "contactType": "customer service",
+          "areaServed": "CR",
+          "availableLanguage": "Spanish",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "17:00"
+          }
+        },
+        {
+          "@type": "ContactPoint",
+          "email": "info@via-agro.com",
+          "contactType": "customer service",
+          "areaServed": "CR",
+          "availableLanguage": "Spanish"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "XRJF+98 San Antonio",
+        "addressLocality": "Heredia",
+        "postalCode": "40701",
+        "addressCountry": "CR"
+      },
+      "telephone": "+506-6317-0116",
+      "email": "info@via-agro.com",
+      "knowsAbout": [
+        "Medicamentos veterinarios",
+        "Distribución agropecuaria",
+        "Salud animal",
+        "Ganadería",
+        "Bienestar animal",
+        "Asesoría técnica veterinaria"
+      ]
+    },
+    {
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@id": "https://via-agro.com/#localbusiness",
+      "name": "Vía Agro",
+      "url": "https://via-agro.com",
+      "telephone": "+506-6317-0116",
+      "email": "info@via-agro.com",
+      "parentOrganization": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "XRJF+98 San Antonio",
+        "addressLocality": "Heredia",
+        "postalCode": "40701",
+        "addressCountry": "CR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "10.0039",
+        "longitude": "-84.3174"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Costa Rica"
+      },
+      "serviceArea": {
+        "@type": "GeoShape",
+        "box": "8.0 -87.0 11.5 -82.5"
+      }
+    }
+  ]
+}
+</script>

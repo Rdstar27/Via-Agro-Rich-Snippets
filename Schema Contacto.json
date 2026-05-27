@@ -1,0 +1,45 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/contacto/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contacto",
+          "item": "https://via-agro.com/contacto"
+        }
+      ]
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://via-agro.com/contacto/#page",
+      "url": "https://via-agro.com/contacto",
+      "name": "Contacto — Vía Agro Costa Rica",
+      "description": "Contáctenos para consultas sobre medicamentos veterinarios y soluciones agropecuarias. Atención de lunes a viernes de 8:00 a.m. a 5:00 p.m.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/contacto/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://via-agro.com/#localbusiness"
+      }
+    }
+  ]
+}
+</script>

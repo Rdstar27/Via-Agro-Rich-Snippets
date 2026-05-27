@@ -1,0 +1,133 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/pets/gatos/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pets",
+          "item": "https://via-agro.com/pets"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gatos",
+          "item": "https://via-agro.com/pets/gatos"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://via-agro.com/pets/gatos/#page",
+      "url": "https://via-agro.com/pets/gatos",
+      "name": "Medicamentos y productos veterinarios para gatos — Via Agro Pets",
+      "description": "Distribución de medicamentos y productos veterinarios para gatos en Costa Rica. Antibióticos, antiparasitarios, dermatología, suplementos y más.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/pets/gatos/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://via-agro.com/pets/gatos/#categories"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://via-agro.com/pets/gatos/#categories",
+      "name": "Categorías de productos para gatos",
+      "description": "Categorías de medicamentos y productos veterinarios disponibles para gatos.",
+      "numberOfItems": 8,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "WebPage",
+            "name": "Antibióticos",
+            "url": "https://via-agro.com/pets/gatos/antibioticos"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "WebPage",
+            "name": "Antiinflamatorios",
+            "url": "https://via-agro.com/pets/gatos/antiinflamatorios"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "WebPage",
+            "name": "Antiparasitarios",
+            "url": "https://via-agro.com/pets/gatos/antiparasitarios"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "WebPage",
+            "name": "Dermatología",
+            "url": "https://via-agro.com/pets/gatos/dermatologia"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "WebPage",
+            "name": "Nutricionales",
+            "url": "https://via-agro.com/pets/gatos/nutricionales"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "WebPage",
+            "name": "Suplementos",
+            "url": "https://via-agro.com/pets/gatos/suplementos"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "WebPage",
+            "name": "Gastrológicos",
+            "url": "https://via-agro.com/pets/gatos/gastrologicos"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "WebPage",
+            "name": "Cardiológicos",
+            "url": "https://via-agro.com/pets/gatos/cardiologicos"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

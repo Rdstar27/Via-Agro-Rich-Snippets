@@ -1,0 +1,48 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/manejo-animal/reproduccion-iatf/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manejo Animal",
+          "item": "https://via-agro.com/manejo-animal"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reproducción IATF",
+          "item": "https://via-agro.com/manejo-animal/reproduccion-iatf"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://via-agro.com/manejo-animal/reproduccion-iatf/#page",
+      "url": "https://via-agro.com/manejo-animal/reproduccion-iatf",
+      "name": "Reproducción IATF para ganado en Costa Rica — Via Agro",
+      "description": "Productos y protocolos especializados para reproducción bovina con Inseminación Artificial a Tiempo Fijo (IATF) en Costa Rica. Via Agro, distribuidores especializados en manejo animal.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/manejo-animal/reproduccion-iatf/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      }
+    }
+  ]
+}
+</script>

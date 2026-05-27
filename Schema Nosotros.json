@@ -1,0 +1,64 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/nosotros/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Nosotros",
+          "item": "https://via-agro.com/nosotros"
+        }
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://via-agro.com/nosotros/#page",
+      "url": "https://via-agro.com/nosotros",
+      "name": "Nosotros — Vía Agro, distribuidor veterinario en Costa Rica",
+      "description": "Conoce la historia, misión y valores de Vía Agro. Más de 21 años distribuyendo medicamentos veterinarios y soluciones agropecuarias en Costa Rica.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/nosotros/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://via-agro.com/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://via-agro.com/#person-alejandra-molina",
+      "name": "Alejandra Molina",
+      "jobTitle": "Gerente General",
+      "worksFor": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "sameAs": "https://www.linkedin.com/in/alejandra-molina-190a0454/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://via-agro.com/#person-javier-molina",
+      "name": "Dr. Javier Molina",
+      "jobTitle": "Fundador",
+      "worksFor": {
+        "@id": "https://via-agro.com/#organization"
+      }
+    }
+  ]
+}
+</script>

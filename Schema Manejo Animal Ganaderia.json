@@ -1,0 +1,79 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/manejo-animal/ganaderia/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manejo Animal",
+          "item": "https://via-agro.com/manejo-animal"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ganadería",
+          "item": "https://via-agro.com/manejo-animal/ganaderia"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://via-agro.com/manejo-animal/ganaderia/#page",
+      "url": "https://via-agro.com/manejo-animal/ganaderia",
+      "name": "Ganadería — Productos veterinarios para bovinos en Costa Rica",
+      "description": "Productos y medicamentos veterinarios especializados para ganadería de leche y ganadería de carne en Costa Rica.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/manejo-animal/ganaderia/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://via-agro.com/manejo-animal/ganaderia/#categories"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://via-agro.com/manejo-animal/ganaderia/#categories",
+      "name": "Líneas de ganadería",
+      "description": "Soluciones veterinarias especializadas para ganadería de leche y ganadería de carne en Costa Rica.",
+      "numberOfItems": 2,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "WebPage",
+            "name": "Ganadería de Leche",
+            "url": "https://via-agro.com/manejo-animal/ganaderia/leche"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "WebPage",
+            "name": "Ganadería de Carne",
+            "url": "https://via-agro.com/manejo-animal/ganaderia/carne"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

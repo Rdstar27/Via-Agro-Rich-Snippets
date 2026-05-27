@@ -1,0 +1,118 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/manejo-animal/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Manejo Animal",
+          "item": "https://via-agro.com/manejo-animal"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://via-agro.com/manejo-animal/#page",
+      "url": "https://via-agro.com/manejo-animal",
+      "name": "Manejo Animal — Productos y servicios agropecuarios en Costa Rica",
+      "description": "En Via Agro Manejo Animal le ofrecemos los mejores productos y servicios para su finca en Costa Rica. Porcina, ganadería, cercas eléctricas, monitoreo de precisión, pesaje, identificación electrónica y reproducción IATF.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/manejo-animal/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://via-agro.com/manejo-animal/#categories"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://via-agro.com/manejo-animal/#categories",
+      "name": "Categorías de Manejo Animal",
+      "description": "Líneas de productos y servicios especializados para el manejo animal en fincas de Costa Rica.",
+      "numberOfItems": 7,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "WebPage",
+            "name": "Porcina",
+            "url": "https://via-agro.com/manejo-animal/porcina"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "WebPage",
+            "name": "Ganadería",
+            "url": "https://via-agro.com/manejo-animal/ganaderia"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "WebPage",
+            "name": "Cercas Eléctricas",
+            "url": "https://via-agro.com/manejo-animal/cercas-electricas"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "WebPage",
+            "name": "Monitoreo de Precisión",
+            "url": "https://via-agro.com/manejo-animal/monitoreo-de-precision"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "WebPage",
+            "name": "Pesaje",
+            "url": "https://via-agro.com/manejo-animal/pesaje"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "WebPage",
+            "name": "Identificación Electrónica",
+            "url": "https://via-agro.com/manejo-animal/identificacion-electronica"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "WebPage",
+            "name": "Reproducción IATF",
+            "url": "https://via-agro.com/manejo-animal/reproduccion-iatf"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

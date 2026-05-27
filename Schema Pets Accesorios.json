@@ -1,0 +1,48 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://via-agro.com/pets/accesorios/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://via-agro.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pets",
+          "item": "https://via-agro.com/pets"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Accesorios",
+          "item": "https://via-agro.com/pets/accesorios"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://via-agro.com/pets/accesorios/#page",
+      "url": "https://via-agro.com/pets/accesorios",
+      "name": "Accesorios para mascotas — Via Agro Pets Costa Rica",
+      "description": "Accesorios para mascotas en Costa Rica. Via Agro Pets, distribuidores especializados en salud y bienestar animal.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://via-agro.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://via-agro.com/pets/accesorios/#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://via-agro.com/#organization"
+      }
+    }
+  ]
+}
+</script>
